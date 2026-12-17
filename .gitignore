@@ -1,0 +1,6 @@
+/target
+/dist
+/release
+# Old Ghostscript-based tool (third-party freeware) and private test files
+/1.Reduce PDF Size
+/2.test files
